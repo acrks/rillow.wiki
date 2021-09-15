@@ -2,7 +2,7 @@ Welcome to the rillow wiki!
 
 #Rillow Proposal
 
-[Rillow Heroku] (Not yet active)
+[Rillow Heroku (Not Yet Active)](https://www.zillow.com/)
 
 + [MVP List](https://github.com/acrks/rillow/wiki/MVP_List)
 + [Schema](https://github.com/acrks/rillow/wiki/Database-Schema)
