@@ -9,4 +9,4 @@ Welcome to the rillow wiki!
 + [Routes](https://github.com/acrks/rillow/wiki/Routes/)
 + [Sample State](https://github.com/acrks/rillow/wiki/SampleState/)
 + [Frontend Routes and Components](https://github.com/acrks/rillow/wiki/Frontend_Routes_and_Components/)
-+ [Backend Routes](https://github.com/acrks/rillow/wiki/Backend_Routes/)
++ [Backend Routes](https://github.com/acrks/rillow/wiki/Backend-Routes)
