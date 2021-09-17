@@ -16,7 +16,9 @@ Listings
 | id            | integer   | not null, primary key          |
 | creator       | integer   | not null, indexed, foreign key |
 | purchase      | boolean   | not null                       |
-| rental        | boolean   | not null                       |
+| price         | integer   | not null                       |
+| num_bedrooms  | integer   | not null                       |
+| num_bathrooms | float     | not null                       |
 | street_number | integer   | not null                       |
 | street_name   | string    | not null                       |
 | city          | string    | not null                       |
