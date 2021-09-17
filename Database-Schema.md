@@ -10,10 +10,13 @@ Users
 | updated_at      | datetime  | not null                  |
 
 Listings
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
+
+|  column name  | data type |             details            |
+|:-------------:|:---------:|:------------------------------:|
 | id            | integer   | not null, primary key          |
 | creator       | integer   | not null, indexed, foreign key |
+| purchase      | boolean   | not null                       |
+| rental        | boolean   | not null                       |
 | street_number | integer   | not null                       |
 | street_name   | string    | not null                       |
 | city          | string    | not null                       |
