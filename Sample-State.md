@@ -22,7 +22,7 @@ entities: {
       num_bedrooms: 2,
       num_bathrooms: 2.0,
       street_number: 825,
-      street_name: 'Battery St.'
+      street_name: 'Battery St.',
       city: 'San Francisco',
       state: 'California',
       zipcode: 94111
@@ -35,7 +35,7 @@ entities: {
       num_bedrooms: 6,
       num_bathrooms: 5.5,
       street_number: 90,
-      street_name: '5th Avenue'
+      street_name: '5th Avenue',
       city: 'New York',
       state: 'New York',
       zipcode: 10011
