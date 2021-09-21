@@ -1,4 +1,4 @@
-Rillow is the real Zillow! No, really! This website will only search for listings on streets beginning with R.
+Rillow is ****REALLY**** similar to Zillow! But there's a twist! This website will only search for listings on streets beginning with R.
 
 ## 1.Hosting on Heroku (09/26/2021)
 
