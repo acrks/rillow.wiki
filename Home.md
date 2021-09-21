@@ -4,7 +4,7 @@ Welcome to the rillow wiki!
 
 [Rillow Heroku (Not Yet Active)](https://www.zillow.com/)
 
-+ [MVP List](https://github.com/acrks/rillow/wiki/MVP_List)
++ [MVP List](https://github.com/acrks/rillow/wiki/MVP-List)
 + [Schema](https://github.com/acrks/rillow/wiki/Database-Schema)
 + [Routes](https://github.com/acrks/rillow/wiki/Routes/)
 + [Sample State](https://github.com/acrks/rillow/wiki/Sample-State)
