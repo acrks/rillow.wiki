@@ -1,1 +1,21 @@
-temp
+## Frontend routes
+* `/`
+    `* Splash`
+* `/login`
+    `* SessionForm`
+* `/signup`
+    `* SessionForm`
+* `/users/:userId`
+    * `ProfileComponent`
+    * `ListingIndex`
+        `* `ListingIndexItem`
+* `/listings/new`
+    * `ChirpForm`
+* `/listings/:listingId`
+    `* ListingShow`
+* `/listings/:listingId/edit`
+    * `ListingForm`
+* `/tours/new`
+    * `ToursForm`
+* `/tours/:id/edit`
+    * `ToursForm`
