@@ -1,4 +1,4 @@
-Rillow is **_REALLY_** similar to Zillow, but with a twist! This website will only search for listings on streets beginning with R.
+Rillow is **_RILLY_** (get it?) similar to Zillow, but with a twist! This website will only search for listings on streets beginning with R.
 
 ## 1.Hosting on Heroku (09/26/2021)
 
