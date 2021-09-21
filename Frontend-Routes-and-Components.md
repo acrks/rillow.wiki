@@ -1,10 +1,10 @@
 ## Frontend routes
 * `/`
-    `* Splash`
+    * `Splash`
 * `/login`
-    `* SessionForm`
+    * `SessionForm`
 * `/signup`
-    `* SessionForm`
+    * `SessionForm`
 * `/users/:userId`
     * `ProfileComponent`
     * `ListingIndex`
@@ -12,7 +12,7 @@
 * `/listings/new`
     * `ChirpForm`
 * `/listings/:listingId`
-    `* ListingShow`
+    * `ListingShow`
 * `/listings/:listingId/edit`
     * `ListingForm`
 * `/tours/new`
