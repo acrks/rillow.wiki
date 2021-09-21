@@ -10,7 +10,7 @@
     * `ListingIndex`
         * `ListingIndexItem`
 * `/listings/new`
-    * `ChirpForm`
+    * `ListingForm`
 * `/listings/:listingId`
     * `ListingShow`
 * `/listings/:listingId/edit`
