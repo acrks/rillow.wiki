@@ -8,7 +8,7 @@
 * `/users/:userId`
     * `ProfileComponent`
     * `ListingIndex`
-        `* `ListingIndexItem`
+        * `ListingIndexItem`
 * `/listings/new`
     * `ChirpForm`
 * `/listings/:listingId`
