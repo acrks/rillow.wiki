@@ -16,7 +16,7 @@
 |  `column name`  | `data type` |             `details`            |
 |:-------------:|:---------:|:------------------------------:|
 | id            | integer   | not null, primary key          |
-| creator       | integer   | not null, indexed, foreign key |
+| `creator`       | integer   | not null, indexed, foreign_key |
 | purchase      | boolean   | not null                       |
 | price         | integer   | not null                       |
 | num_bedrooms  | integer   | not null                       |
@@ -36,8 +36,8 @@
 | `column name`  | `data type` | `details`                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, indexed, primary key |
-| listing_id   | integer   | not null, foreign key          |
-| favoriter_id | integer   | not null, foreign key          |
+| `listing_id`   | integer   | not null, foreign key          |
+| `favoriter_id` | integer   | not null, foreign key          |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
@@ -48,9 +48,9 @@
 | `column name` | `data type` | `details`                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| listing_id  | integer   | not null, foreign key          |
-| tourist_id  | integer   | not null, foreign key          |
-| agent_id    | integer   | not null, foreign key          |
+| `listing_id`  | integer   | not null, foreign key          |
+| `tourist_id`  | integer   | not null, foreign key          |
+| `agent_id`    | integer   | not null, foreign key          |
 | tour_time   | datetime  | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
