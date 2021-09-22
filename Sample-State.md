@@ -56,6 +56,18 @@ entities: {
         tourTime: December 15, 2021, 08:00:00
     }
   }
-}
+},
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    userForm: ["Username cannot be blank", "Password cannot be blank", "Email cannot be blank"]
+    login: ["Incorrect username/password combination"],
+    listingForm: ["Number of bedrooms cannot be 0", "Number of baths cannot be 0", "Zipcode cannot be blank", "Street name cannot be blank", "Street number cannot be blank", "City cannot be blank", "State cannot be blank"],
+    tourForm: ["Date/Time cannot be blank"]
+    
+  },
+  session: { currentUserId: 4 }
 }
 ```
