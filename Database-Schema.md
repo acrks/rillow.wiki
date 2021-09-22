@@ -44,8 +44,8 @@
 | `updated_at`   | datetime  | not null                       |
 
 * index on `id, unique: true`
-* favorite_id references user liking/favoriting the listing
-* listing_id references id of listing
+* `favorite_id` references `users`
+* `listing_id` references `listings`
 
 ### `tours`
 | column name | data type | details                        |
