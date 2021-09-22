@@ -47,7 +47,7 @@
 * favorite_id references user liking/favoriting the listing
 * listing_id references id of listing
 
-### `Tours`
+### `tours`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
