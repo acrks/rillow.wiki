@@ -1,5 +1,5 @@
-Users
-| column name     | data type | details                   |
+### `Users`
+| `column name`     | `data type` | `details `                  |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -9,9 +9,9 @@ Users
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Listings
+### `Listings`
 
-|  column name  | data type |             details            |
+|  `column name`  | `data type` |             `details`            |
 |:-------------:|:---------:|:------------------------------:|
 | id            | integer   | not null, primary key          |
 | creator       | integer   | not null, indexed, foreign key |
@@ -30,8 +30,8 @@ Listings
 * creator_id references users
 * index on creator_id
 
-Favorite List
-| column name  | data type | details                        |
+### `Favorite List`
+| `column name`  | `data type` | `details`                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, indexed, primary key |
 | listing_id   | integer   | not null, foreign key          |
@@ -42,8 +42,8 @@ Favorite List
 * favorite_id references user liking/favoriting the listing
 * listing_id references id of listing
 
-Tours
-| column name | data type | details                        |
+### `Tours`
+| `column name` | `data type` | `details`                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
 | listing_id  | integer   | not null, foreign key          |
