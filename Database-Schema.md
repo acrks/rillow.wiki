@@ -9,6 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* 
+
 ### `Listings`
 
 |  `column name`  | `data type` |             `details`            |
@@ -52,3 +54,7 @@
 | tour_time   | datetime  | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* listing_id refers to the id of a listing
+* tourist_id refers to the id of the user who is scheduling the tour and looking to rent or buy
+* agent_id refers to the id of the user who created the listing
