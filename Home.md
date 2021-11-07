@@ -1,8 +1,6 @@
 Welcome to the rillow wiki!
 
-#Rillow Proposal
-
-[Rillow Heroku](https://rillow.herokuapp.com/)
+[Live Link](https://rillow.herokuapp.com/)
 
 + [MVP List](https://github.com/acrks/rillow/wiki/MVP-List)
 + [Schema](https://github.com/acrks/rillow/wiki/Database-Schema)
