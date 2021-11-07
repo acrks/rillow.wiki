@@ -1,4 +1,4 @@
-Rillow is **_RILLY_** similar to Zillow, but with a twist! This website will only search for listings with addresses that contain R.
+Rillow is a real-estate social media app that, for legal reasons, is **_RILLY_** similar to another app, but not an exact clone.
 
 ## 1. Hosting on Heroku (09/26/2021)
 
