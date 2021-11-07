@@ -1,4 +1,4 @@
-Rillow is a real-estate social media app that, for legal reasons, is **_RILLY_** similar to another app, but not an exact clone.
+Rillow is a real-estate web application that is **_RILLY_** similar to another real-estate platform, but for legal reasons, not an exact clone.
 
 ## 1. Hosting on Heroku (09/26/2021)
 
